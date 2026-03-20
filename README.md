@@ -1,2 +1,3 @@
-# nova-analytics-dashboard-8s55
+# Nova Analytics Dashboard 8S55
+
 A repository to test GitHub automation for issue management.
